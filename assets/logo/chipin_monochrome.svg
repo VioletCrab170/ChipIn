@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <g transform="translate(512 512) scale(0.6) translate(-512 -512)">
+  <circle cx="512" cy="512" r="345" fill="none" stroke="#FFF" stroke-width="56" stroke-linecap="round"
+          stroke-dasharray="89.70 90.94" transform="rotate(-97.448 512 512)"/>
+  <path d="M602.51 602.51 A128 128 0 1 1 602.51 421.49" fill="none" stroke="#FFF" stroke-width="80" stroke-linecap="round"/>
+  <circle cx="660" cy="512" r="52" fill="#FFF"/>
+  </g>
+</svg>
