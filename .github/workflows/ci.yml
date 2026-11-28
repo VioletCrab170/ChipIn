@@ -40,7 +40,7 @@ jobs:
       - name: Build release APK
         run: flutter build apk --release
 
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v6
         with:
           name: chipin-apk
           path: build/app/outputs/flutter-apk/app-release.apk
